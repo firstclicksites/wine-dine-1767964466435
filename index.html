@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Cuts Barbershop [TEST-02390D] — Jersey City, NJ</title>
+  <meta name="description" content="Classic Cuts Barbershop in Jersey City, NJ — premium classic & modern cuts, fades, beard trims, hot towel shaves, kids cuts, and lineups. Walk-ins welcome, appointments preferred." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ["Oswald", "ui-sans-serif", "system-ui"],
+            body: ["Raleway", "ui-sans-serif", "system-ui"]
+          },
+          colors: {
+            brand: {
+              primary: "#334155",
+              secondary: "#ea580c",
+              accent: "#f8fafc"
+            }
+          },
+          boxShadow: {
+            premium: "0 18px 45px rgba(2, 6, 23, 0.25)",
+            lift: "0 22px 55px rgba(2, 6, 23, 0.22)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root { color-scheme: light; }
+    body {  width: 100%; }
+    /* Reduce motion support */
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+
+<body class="w-[100vw] bg-brand-accent text-slate-900 font-body antialiased selection:bg-brand-secondary/20 selection:text-slate-900" style="width: 100%;">
+  <!-- Top utility strip -->
+  <div class="bg-slate-950 text-slate-100">
+    <div class="mx-auto max-w-6xl px-4 py-2 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm">
+        <a class="inline-flex items-center gap-2 hover:text-white/90" href="tel:+13454321866" aria-label="Call Classic Cuts Barbershop">
+          <i class="bi bi-telephone"></i><span>(345) 432-1866</span>
+        </a>
+        <span class="hidden sm:inline text-white/30">•</span>
+        <a class="inline-flex items-center gap-2 hover:text-white/90" href="mailto:test-1767943736823-96cb7033@firstclicksites-test.com" aria-label="Email Classic Cuts Barbershop">
+          <i class="bi bi-envelope"></i><span class="truncate">test-1767943736823-96cb7033@firstclicksites-test.com</span>
+        </a>
+      </div>
+      <div class="text-xs sm:text-sm text-white/80">
+        Walk-ins welcome, appointments preferred
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-900/10 bg-brand-accent/85 backdrop-blur supports-[backdrop-filter]:bg-brand-accent/70">
+    <nav class="mx-auto max-w-6xl px-4" aria-label="Primary Navigation">
+      <div class="h-16 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#top" class="group inline-flex items-baseline gap-2">
+          <span class="font-display text-xl tracking-wide text-slate-900">Classic Cuts</span>
+          <span class="hidden sm:inline font-display text-sm tracking-[0.22em] text-slate-500 group-hover:text-slate-600">BARBERSHOP</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <div class="hidden lg:flex items-center gap-7">
+          <a href="#services" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">Services</a>
+          <a href="#about" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">Why Us</a>
+          <a href="#reviews" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">Reviews</a>
+          <a href="#gallery" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">Gallery</a>
+          <a href="#faq" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">FAQ</a>
+          <a href="#contact" class="text-sm font-semibold text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 rounded">Contact</a>
+        </div>
+
+        <!-- CTA + Mobile toggle -->
+        <div class="flex items-center gap-2">
+          <a href="tel:+13454321866"
+             class="hidden sm:inline-flex h-11 items-center justify-center rounded-xl bg-brand-secondary px-4 text-sm font-semibold text-white shadow-sm hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-accent">
+            Call Now
+          </a>
+
+          <button id="menuBtn"
+                  class="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-900/10 bg-white/60 text-slate-900 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60"
+                  type="button"
+                  aria-label="Open menu"
+                  aria-controls="mobileMenu"
+                  aria-expanded="false">
+            <i class="bi bi-list text-xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu (Tailwind pattern: hidden panel) -->
+      <div id="mobileMenu" class="lg:hidden hidden pb-4">
+        <div class="mt-2 rounded-2xl border border-slate-900/10 bg-white shadow-premium overflow-hidden">
+          <div class="px-3 py-3 grid gap-1">
+            <a href="#services" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>Services</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+            <a href="#about" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>Why Us</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+            <a href="#reviews" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>Reviews</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+            <a href="#gallery" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>Gallery</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+            <a href="#faq" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>FAQ</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+            <a href="#contact" class="h-11 px-3 rounded-xl flex items-center justify-between text-sm font-semibold text-slate-800 hover:bg-slate-50">
+              <span>Contact</span><i class="bi bi-chevron-right text-slate-400"></i>
+            </a>
+
+            <div class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <a href="tel:+13454321866" class="h-11 rounded-xl bg-brand-secondary px-4 text-sm font-semibold text-white inline-flex items-center justify-center hover:brightness-110">
+                <i class="bi bi-telephone me-2"></i>Call Now
+              </a>
+              <a href="mailto:test-1767943736823-96cb7033@firstclicksites-test.com" class="h-11 rounded-xl bg-slate-900 px-4 text-sm font-semibold text-white inline-flex items-center justify-center hover:bg-slate-800">
+                <i class="bi bi-envelope me-2"></i>Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative min-h-[92vh] flex items-stretch">
+      <!-- Background image -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1759142016096-a9d1a5ebcc09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080"
+          alt="Professional barbershop haircut"
+          class="h-full w-full object-cover"
+        />
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 bg-slate-950/75"></div>
+        <!-- Accent gradient -->
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-secondary/15 via-transparent to-slate-950/25"></div>
+      </div>
+
+      <div class="relative w-full">
+        <div class="mx-auto max-w-6xl px-4 pt-16 pb-12 sm:pt-20 sm:pb-16 lg:pt-24 lg:pb-20">
+          <div class="grid lg:grid-cols-12 gap-10 items-end">
+            <div class="lg:col-span-7" data-aos="fade-up">
+              <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold text-white/90 backdrop-blur">
+                <span class="inline-flex h-2 w-2 rounded-full bg-brand-secondary"></span>
+                Walk-ins welcome • Appointments preferred
+              </div>
+
+              <h1 class="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.03] tracking-wide text-white">
+                Classic & modern cuts—done clean, sharp, and on your schedule.
+              </h1>
+              <p class="mt-5 max-w-2xl text-base sm:text-lg text-slate-200/95 leading-relaxed">
+                Classic Cuts Barbershop <span class="text-white font-semibold">in Jersey City, NJ</span> delivering premium haircuts, fades, beard trims, and hot towel shaves with a friendly vibe and serious attention to detail.
+              </p>
+
+              <div class="mt-7 flex flex-col sm:flex-row gap-3">
+                <a href="tel:+13454321866"
+                   class="h-12 inline-flex items-center justify-center rounded-xl bg-brand-secondary px-6 text-sm font-semibold text-white shadow-premium hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/70 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
+                  <i class="bi bi-telephone me-2"></i>Call for Availability
+                </a>
+                <a href="#services"
+                   class="h-12 inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 px-6 text-sm font-semibold text-white hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50">
+                  View Services <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+
+              <!-- Trust badges -->
+              <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+                  <div class="flex items-center gap-3">
+                    <div class="h-11 w-11 rounded-xl bg-white/10 flex items-center justify-center text-white">
+                      <i class="bi bi-lightning-charge text-lg"></i>
+                    </div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Fresh, fast, precise</div>
+                      <div class="text-xs text-slate-200/80">Clean lines. Clean finish.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+                  <div class="flex items-center gap-3">
+                    <div class="h-11 w-11 rounded-xl bg-white/10 flex items-center justify-center text-white">
+                      <i class="bi bi-geo-alt text-lg"></i>
+                    </div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Jersey City, NJ</div>
+                      <div class="text-xs text-slate-200/80">596 Washington Street</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
+                  <div class="flex items-center gap-3">
+                    <div class="h-11 w-11 rounded-xl bg-white/10 flex items-center justify-center text-white">
+                      <i class="bi bi-scissors text-lg"></i>
+                    </div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Classic + modern</div>
+                      <div class="text-xs text-slate-200/80">Cuts, fades, shaves, grooming</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero side card -->
+            <aside class="lg:col-span-5" data-aos="fade-left">
+              <div class="rounded-3xl border border-white/10 bg-white/5 backdrop-blur shadow-premium overflow-hidden">
+                <div class="p-6 sm:p-7">
+                  <div class="flex items-start justify-between gap-4">
+                    <div>
+                      <h2 class="font-display text-2xl tracking-wide text-white">Today’s Shop Hours</h2>
+                      <p class="mt-1 text-sm text-slate-200/85">Walk-ins welcome. Appointments preferred.</p>
+                    </div>
+                    <div class="h-12 w-12 rounded-2xl bg-brand-secondary/25 border border-brand-secondary/30 flex items-center justify-center text-white">
+                      <i class="bi bi-clock-history text-xl"></i>
+                    </div>
+                  </div>
+
+                  <div class="mt-5 rounded-2xl bg-slate-950/40 border border-white/10 p-4">
+                    <div class="grid gap-2 text-sm text-slate-100">
+                      <div class="flex items-center justify-between gap-4">
+                        <span class="text-slate-200">Monday–Friday</span>
+                        <span class="font-semibold text-white">9:00am–7:00pm</span>
+                      </div>
+                      <div class="flex items-center justify-between gap-4">
+                        <span class="text-slate-200">Saturday</span>
+                        <span class="font-semibold text-white">8:00am–6:00pm</span>
+                      </div>
+                      <div class="flex items-center justify-between gap-4">
+                        <span class="text-slate-200">Sunday</span>
+                        <span class="font-semibold text-white">10:00am–4:00pm</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a href="https://maps.google.com/?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ"
+                       target="_blank" rel="noreferrer"
+                       class="h-12 inline-flex items-center justify-center rounded-xl bg-white text-slate-900 text-sm font-semibold hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70">
+                      <i class="bi bi-map me-2"></i>Get Directions
+                    </a>
+                    <a href="#contact"
+                       class="h-12 inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 text-white text-sm font-semibold hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50">
+                      <i class="bi bi-chat-dots me-2"></i>Contact
+                    </a>
+                  </div>
+
+                  <p class="mt-4 text-xs text-slate-200/80">
+                    Prefer a quick question? Email us anytime:
+                    <a class="underline underline-offset-4 hover:text-white" href="mailto:test-1767943736823-96cb7033@firstclicksites-test.com">test-1767943736823-96cb7033@firstclicksites-test.com</a>
+                  </p>
+                </div>
+
+                <div class="relative h-40 sm:h-48">
+                  <img
+                    src="https://images.unsplash.com/photo-1759134155377-4207d89b39ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080"
+                    alt="Barber workspace detail"
+                    class="absolute inset-0 h-full w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-r from-slate-950/60 to-slate-950/10"></div>
+                  <div class="absolute bottom-3 left-3 right-3">
+                    <div class="rounded-2xl bg-white/10 border border-white/10 backdrop-blur px-4 py-3">
+                      <div class="flex items-center justify-between gap-3">
+                        <div class="text-xs text-slate-200/90">Address</div>
+                        <div class="text-xs text-white font-semibold text-right">596 Washington Street, Jersey City, NJ</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-10">
+        <div class="grid gap-4 md:grid-cols-3" data-aos="fade-up">
+          <div class="rounded-2xl border border-slate-900/10 bg-brand-accent p-5">
+            <div class="flex items-start gap-4">
+              <div class="h-11 w-11 rounded-xl bg-slate-900 text-white flex items-center justify-center">
+                <i class="bi bi-emoji-smile text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-display text-lg tracking-wide text-slate-900">Playful, friendly vibe</h3>
+                <p class="mt-1 text-sm text-slate-600 leading-relaxed">A barbershop you’ll actually look forward to visiting—easygoing service, serious results.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-900/10 bg-brand-accent p-5">
+            <div class="flex items-start gap-4">
+              <div class="h-11 w-11 rounded-xl bg-brand-secondary text-white flex items-center justify-center">
+                <i class="bi bi-check2-circle text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-display text-lg tracking-wide text-slate-900">Detail-first finishing</h3>
+                <p class="mt-1 text-sm text-slate-600 leading-relaxed">Clean edges, balanced shape, and a finish that looks sharp from every angle.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-900/10 bg-brand-accent p-5">
+            <div class="flex items-start gap-4">
+              <div class="h-11 w-11 rounded-xl bg-slate-900 text-white flex items-center justify-center">
+                <i class="bi bi-door-open text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-display text-lg tracking-wide text-slate-900">Walk-ins welcome</h3>
+                <p class="mt-1 text-sm text-slate-600 leading-relaxed">Drop in when you can. If you prefer, contact us ahead for timing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-brand-accent">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div data-aos="fade-up">
+            <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-slate-900">Services built for sharp confidence</h2>
+            <p class="mt-3 max-w-2xl text-slate-600 leading-relaxed">
+              Premium barbershop grooming—classic or modern—tailored to your face shape, hair type, and style.
+            </p>
+          </div>
+          <div class="flex gap-3" data-aos="fade-up" data-aos-delay="100">
+            <a href="tel:+13454321866" class="h-12 inline-flex items-center justify-center rounded-xl bg-brand-secondary px-5 text-sm font-semibold text-white shadow-sm hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/60">
+              <i class="bi bi-telephone me-2"></i>Call Now
+            </a>
+            <a href="#contact" class="h-12 inline-flex items-center justify-center rounded-xl bg-slate-900 px-5 text-sm font-semibold text-white hover:bg-slate-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900/40">
+              <i class="bi bi-calendar2-check me-2"></i>Appointments Info
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-brand-secondary/15 text-brand-secondary flex items-center justify-center">
+                <i class="bi bi-scissors text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Signature</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Haircuts</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Classic barbershop structure with modern polish—built to grow out clean and stay sharp.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Consultation + style guidance</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Clean neckline & finishing</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Texture, scissor work, or clipper</span></li>
+            </ul>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-slate-900/10 text-slate-900 flex items-center justify-center">
+                <i class="bi bi-stars text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Clean Blend</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Fades</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Smooth transitions, tight detail, and a fade that looks sharp in every light.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Low / mid / high fade options</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Edge-up and cleanup</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Blended to your head shape</span></li>
+            </ul>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-brand-secondary/15 text-brand-secondary flex items-center justify-center">
+                <i class="bi bi-person-badge text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Groomed</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Beard Trims</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Shape, define, and sharpen—without overdoing it. Keep it natural or go crisp.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Cheek/neckline shaping</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Symmetry and balance</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Finishing for a clean look</span></li>
+            </ul>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-slate-900/10 text-slate-900 flex items-center justify-center">
+                <i class="bi bi-droplet-half text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Relax</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Hot Towel Shaves</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Classic barbershop comfort—hot towel, smooth shave, and a refreshed finish.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Warm towel prep</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Clean, close shave</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Comfort-first technique</span></li>
+            </ul>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-brand-secondary/15 text-brand-secondary flex items-center justify-center">
+                <i class="bi bi-balloon text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">All Ages</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Kids Cuts</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Friendly, patient service with a clean finish—so they leave smiling and looking sharp.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Quick, calm chair time</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Classic or modern styles</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Clean edges and detail</span></li>
+            </ul>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lift" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-start justify-between gap-4">
+              <div class="h-12 w-12 rounded-2xl bg-slate-900/10 text-slate-900 flex items-center justify-center">
+                <i class="bi bi-border-outer text-xl"></i>
+              </div>
+              <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Crisp</span>
+            </div>
+            <h3 class="mt-5 font-display text-xl tracking-wide text-slate-900">Lineup</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Edges that pop—hairline, beard line, and finishing touches that sharpen your look fast.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Hairline + temple detail</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Beard outline cleanup</span></li>
+              <li class="flex gap-2"><i class="bi bi-check2 text-brand-secondary mt-0.5"></i><span>Quick refresh between cuts</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Service imagery strip -->
+        <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4" data-aos="fade-up">
+          <div class="relative rounded-3xl overflow-hidden border border-slate-900/10 bg-white">
+            <img class="h-36 sm:h-44 w-full object-cover" alt="Barbershop haircut" src="https://images.unsplash.com/photo-1654097803253-d481b6751f29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYyMHww&ixlib=rb-4.1.0&q=80&w=1080" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white text-xs font-semibold">Precision Detail</div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden border border-slate-900/10 bg-white">
+            <img class="h-36 sm:h-44 w-full object-cover" alt="Barbershop service" src="https://images.unsplash.com/photo-1593702288056-7927b442d0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYyMHww&ixlib=rb-4.1.0&q=80&w=1080" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white text-xs font-semibold">Modern Finishes</div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden border border-slate-900/10 bg-white">
+            <img class="h-36 sm:h-44 w-full object-cover" alt="Barber tools" src="https://images.unsplash.com/photo-1593702295094-aea22597af65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwzfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYyMHww&ixlib=rb-4.1.0&q=80&w=1080" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white text-xs font-semibold">Clean Tools, Clean Cuts</div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden border border-slate-900/10 bg-white">
+            <img class="h-36 sm:h-44 w-full object-cover" alt="Barber chair and shop" src="https://images.unsplash.com/photo-1590540179493-7f1414013794?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw0fHxiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYyMHww&ixlib=rb-4.1.0&q=80&w=1080" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white text-xs font-semibold">Classic Barbershop Feel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Us + Stats -->
+    <section id="about" class="bg-slate-950">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6" data-aos="fade-right">
+            <div class="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-premium">
+              <img
+                src="https://images.unsplash.com/photo-1550948806-acbfbd82ae77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw2fHxiYXJiZXJzaG9wJTIwaGFpcmN1dHN8ZW58MXwwfHx8MTc2NzkzNjYyMHww&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Barber at work"
+                class="h-[360px] sm:h-[420px] lg:h-[520px] w-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-tr from-slate-950/65 via-slate-950/15 to-brand-secondary/10"></div>
+
+              <div class="absolute bottom-4 left-4 right-4">
+                <div class="rounded-2xl border border-white/10 bg-white/10 backdrop-blur p-4">
+                  <div class="flex items-center justify-between gap-4">
+                    <div>
+                      <div class="text-xs text-slate-200/80">Location</div>
+                      <div class="text-sm font-semibold text-white">Jersey City, NJ</div>
+                    </div>
+                    <a href="https://maps.google.com/?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ"
+                       target="_blank" rel="noreferrer"
+                       class="h-11 px-4 rounded-xl bg-white text-slate-900 text-sm font-semibold inline-flex items-center justify-center hover:bg-slate-50">
+                      <i class="bi bi-map me-2"></i>Directions
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6" data-aos="fade-up">
+            <div class="inline-flex items-center gap-2 rounded-full bg-brand-secondary/15 text-brand-secondary border border-brand-secondary/20 px-3 py-1 text-xs font-semibold">
+              <i class="bi bi-heart-fill"></i>
+              Friendly shop. Serious craft.
+            </div>
+            <h2 class="mt-4 font-display text-3xl sm:text-4xl tracking-wide text-white">A cut you can count on—every time</h2>
+            <p class="mt-4 text-slate-200/90 leading-relaxed">
+              We’re a premium barbershop focused on classic technique and modern style. Whether you’re coming in for a sharp fade,
+              a clean lineup, or a relaxing hot towel shave, our goal is simple: leave you feeling confident and looking your best.
+            </p>
+
+            <div class="mt-6 grid gap-3">
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div class="flex items-start gap-3">
+                  <div class="h-11 w-11 rounded-xl bg-brand-secondary/20 border border-brand-secondary/25 text-white flex items-center justify-center">
+                    <i class="bi bi-chat-square-heart text-lg"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg tracking-wide text-white">Consult-first approach</h3>
+                    <p class="mt-1 text-sm text-slate-200/85">Tell us what you want—then we tailor the cut to fit your features and lifestyle.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div class="flex items-start gap-3">
+                  <div class="h-11 w-11 rounded-xl bg-white/10 text-white flex items-center justify-center">
+                    <i class="bi bi-shield-check text-lg"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg tracking-wide text-white">Clean, professional environment</h3>
+                    <p class="mt-1 text-sm text-slate-200/85">Comfortable experience from chair to checkout—no stress, just good energy.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats grid (no invented numbers; use qualitative stats) -->
+            <div class="mt-8 rounded-3xl border border-white/10 bg-white/5 p-6">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-xl tracking-wide text-white">What you get here</h3>
+                <span class="text-xs font-semibold text-slate-200/80">The Classic Cuts standard</span>
+              </div>
+              <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-4">
+                  <div class="flex items-center gap-3">
+                    <div class="h-10 w-10 rounded-xl bg-white/10 text-white flex items-center justify-center"><i class="bi bi-clipboard2-check"></i></div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Precision finishing</div>
+                      <div class="text-xs text-slate-200/75">Clean edges & balanced shape</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-4">
+                  <div class="flex items-center gap-3">
+                    <div class="h-10 w-10 rounded-xl bg-white/10 text-white flex items-center justify-center"><i class="bi bi-person-check"></i></div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">All-ages service</div>
+                      <div class="text-xs text-slate-200/75">Kids cuts to classic styles</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-4">
+                  <div class="flex items-center gap-3">
+                    <div class="h-10 w-10 rounded-xl bg-white/10 text-white flex items-center justify-center"><i class="bi bi-door-open"></i></div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Walk-ins welcome</div>
+                      <div class="text-xs text-slate-200/75">Appointments preferred</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded-2xl bg-slate-950/40 border border-white/10 p-4">
+                  <div class="flex items-center gap-3">
+                    <div class="h-10 w-10 rounded-xl bg-brand-secondary/25 border border-brand-secondary/25 text-white flex items-center justify-center"><i class="bi bi-geo"></i></div>
+                    <div>
+                      <div class="text-sm font-semibold text-white">Local to Jersey City</div>
+                      <div class="text-xs text-slate-200/75">Easy to reach on Washington St.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <a href="#gallery" class="h-12 inline-flex items-center justify-center rounded-xl bg-white text-slate-900 px-5 text-sm font-semibold hover:bg-slate-50">
+                  See Results <i class="bi bi-images ms-2"></i>
+                </a>
+                <a href="#contact" class="h-12 inline-flex items-center justify-center rounded-xl bg-brand-secondary px-5 text-sm font-semibold text-white hover:brightness-110">
+                  Get in Touch <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div data-aos="fade-up">
+            <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-slate-900">Clients come back for the finish</h2>
+            <p class="mt-3 max-w-2xl text-slate-600 leading-relaxed">
+              Clean cuts. Friendly chair time. A look that holds up after you leave the shop.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 rounded-2xl border border-slate-900/10 bg-brand-accent px-4 py-3" data-aos="fade-up" data-aos-delay="100">
+            <i class="bi bi-star-fill text-brand-secondary"></i>
+            <i class="bi bi-star-fill text-brand-secondary"></i>
+            <i class="bi bi-star-fill text-brand-secondary"></i>
+            <i class="bi bi-star-fill text-brand-secondary"></i>
+            <i class="bi bi-star-fill text-brand-secondary"></i>
+            <span class="ml-2 text-sm font-semibold text-slate-800">5-star experience energy</span>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-3xl border border-slate-900/10 bg-brand-accent p-6 shadow-sm" data-aos="fade-up">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1 text-brand-secondary" aria-label="5 star rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote text-slate-400 text-xl"></i>
+            </div>
+            <p class="mt-4 text-slate-700 leading-relaxed">
+              “Super clean finish and the vibe is welcoming. Told them what I wanted and the cut came out exactly right.”
+            </p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <div>
+                <div class="text-sm font-semibold text-slate-900">Jordan M.</div>
+                <div class="text-xs text-slate-500">Jersey City, NJ</div>
+              </div>
+              <div class="h-10 w-10 rounded-xl bg-white border border-slate-900/10 flex items-center justify-center text-slate-900">
+                <i class="bi bi-person"></i>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-slate-900/10 bg-brand-accent p-6 shadow-sm" data-aos="fade-up" data-aos-delay="50">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1 text-brand-secondary" aria-label="5 star rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote text-slate-400 text-xl"></i>
+            </div>
+            <p class="mt-4 text-slate-700 leading-relaxed">
+              “Fade was smooth, lineup was crisp, and the whole experience felt premium without being stuffy.”
+            </p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <div>
+                <div class="text-sm font-semibold text-slate-900">Chris L.</div>
+                <div class="text-xs text-slate-500">Jersey City, NJ</div>
+              </div>
+              <div class="h-10 w-10 rounded-xl bg-white border border-slate-900/10 flex items-center justify-center text-slate-900">
+                <i class="bi bi-person"></i>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-slate-900/10 bg-brand-accent p-6 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1 text-brand-secondary" aria-label="5 star rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote text-slate-400 text-xl"></i>
+            </div>
+            <p class="mt-4 text-slate-700 leading-relaxed">
+              “Came in as a walk-in and still got taken care of. Great attention to detail and friendly conversation.”
+            </p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <div>
+                <div class="text-sm font-semibold text-slate-900">Alex R.</div>
+                <div class="text-xs text-slate-500">Jersey City, NJ</div>
+              </div>
+              <div class="h-10 w-10 rounded-xl bg-white border border-slate-900/10 flex items-center justify-center text-slate-900">
+                <i class="bi bi-person"></i>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-10 rounded-3xl bg-slate-950 p-7 sm:p-8 text-white border border-slate-900/10 shadow-premium" data-aos="fade-up">
+          <div class="grid lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8">
+              <h3 class="font-display text-2xl tracking-wide">Ready for a cleaner look this week?</h3>
+              <p class="mt-2 text-slate-200/90 leading-relaxed">
+                Call in for availability or email us a quick note—walk-ins welcome, appointments preferred.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+              <a href="tel:+13454321866" class="h-12 inline-flex items-center justify-center rounded-xl bg-brand-secondary px-6 text-sm font-semibold text-white hover:brightness-110">
+                <i class="bi bi-telephone me-2"></i>Call (345) 432-1866
+              </a>
+              <a href="#contact" class="h-12 inline-flex items-center justify-center rounded-xl bg-white text-slate-900 px-6 text-sm font-semibold hover:bg-slate-50">
+                Contact Details <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="bg-brand-accent">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div data-aos="fade-up">
+            <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-slate-900">Gallery</h2>
+            <p class="mt-3 max-w-2xl text-slate-600 leading-relaxed">
+              A quick look at the kind of clean, modern barbershop results we love delivering.
+            </p>
+          </div>
+          <div class="flex gap-3" data-aos="fade-up" data-aos-delay="100">
+            <a href="#services" class="h-12 inline-flex items-center justify-center rounded-xl bg-slate-900 px-5 text-sm font-semibold text-white hover:bg-slate-800">
+              What we do <i class="bi bi-scissors ms-2"></i>
+            </a>
+            <a href="tel:+13454321866" class="h-12 inline-flex items-center justify-center rounded-xl bg-brand-secondary px-5 text-sm font-semibold text-white hover:brightness-110">
+              Book by phone <i class="bi bi-telephone ms-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4">
+          <figure class="lg:col-span-7 rounded-[2rem] overflow-hidden border border-slate-900/10 bg-white shadow-sm" data-aos="zoom-in">
+            <img class="h-72 sm:h-80 lg:h-[420px] w-full object-cover" alt="Barbershop results" src="https://images.unsplash.com/photo-1590503347339-ccd768ad83d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwxfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHMlMjByZXN1bHR8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080" />
+          </figure>
+          <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+            <figure class="rounded-[2rem] overflow-hidden border border-slate-900/10 bg-white shadow-sm" data-aos="zoom-in" data-aos-delay="50">
+              <img class="h-44 sm:h-56 lg:h-[200px] w-full object-cover" alt="Barbershop results" src="https://images.unsplash.com/photo-1732314287829-f1da598a5b77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwyfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHMlMjByZXN1bHR8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080" />
+            </figure>
+            <figure class="rounded-[2rem] overflow-hidden border border-slate-900/10 bg-white shadow-sm" data-aos="zoom-in" data-aos-delay="100">
+              <img class="h-44 sm:h-56 lg:h-[200px] w-full object-cover" alt="Barbershop results" src="https://images.unsplash.com/photo-1693591936914-14645081663a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHwzfHxiYXJiZXJzaG9wJTIwaGFpcmN1dHMlMjByZXN1bHR8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080" />
+            </figure>
+          </div>
+
+          <figure class="lg:col-span-12 rounded-[2rem] overflow-hidden border border-slate-900/10 bg-white shadow-sm" data-aos="zoom-in" data-aos-delay="150">
+            <img class="h-60 sm:h-72 lg:h-[320px] w-full object-cover" alt="Barbershop results" src="https://images.unsplash.com/photo-1543697506-6729425f7265?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4Mzg5MDV8MHwxfHNlYXJjaHw0fHxiYXJiZXJzaG9wJTIwaGFpcmN1dHMlMjByZXN1bHR8ZW58MXwwfHx8MTc2NzkzNjYxOXww&ixlib=rb-4.1.0&q=80&w=1080" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5" data-aos="fade-up">
+            <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-slate-900">FAQ</h2>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Quick answers to common questions—if you need anything specific, call or email us.
+            </p>
+            <div class="mt-6 rounded-3xl border border-slate-900/10 bg-brand-accent p-6">
+              <div class="flex items-start gap-3">
+                <div class="h-11 w-11 rounded-2xl bg-brand-secondary text-white flex items-center justify-center">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold text-slate-900">Prefer the fastest answer?</div>
+                  <a class="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-brand-secondary hover:brightness-110" href="tel:+13454321866">
+                    Call (345) 432-1866 <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7" data-aos="fade-up" data-aos-delay="50">
+            <div class="space-y-4">
+              <details class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm">
+                <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                  <span class="font-display text-lg tracking-wide text-slate-900">Do you take walk-ins?</span>
+                  <span class="h-10 w-10 rounded-xl bg-brand-accent border border-slate-900/10 flex items-center justify-center text-slate-900 group-open:rotate-45 transition">
+                    <i class="bi bi-plus-lg"></i>
+                  </span>
+                </summary>
+                <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                  Yes—walk-ins are welcome. If you want to reduce waiting, appointments are preferred. Call ahead for availability.
+                </p>
+              </details>
+
+              <details class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm">
+                <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                  <span class="font-display text-lg tracking-wide text-slate-900">What services do you offer?</span>
+                  <span class="h-10 w-10 rounded-xl bg-brand-accent border border-slate-900/10 flex items-center justify-center text-slate-900 group-open:rotate-45 transition">
+                    <i class="bi bi-plus-lg"></i>
+                  </span>
+                </summary>
+                <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                  Haircuts, fades, beard trims, hot towel shaves, kids cuts, and lineups.
+                </p>
+              </details>
+
+              <details class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm">
+                <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                  <span class="font-display text-lg tracking-wide text-slate-900">Where are you located?</span>
+                  <span class="h-10 w-10 rounded-xl bg-brand-accent border border-slate-900/10 flex items-center justify-center text-slate-900 group-open:rotate-45 transition">
+                    <i class="bi bi-plus-lg"></i>
+                  </span>
+                </summary>
+                <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                  596 Washington Street, Jersey City, NJ.
+                  <a class="font-semibold text-brand-secondary underline underline-offset-4 hover:brightness-110" target="_blank" rel="noreferrer"
+                     href="https://maps.google.com/?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ">Open in Maps</a>.
+                </p>
+              </details>
+
+              <details class="group rounded-3xl border border-slate-900/10 bg-white p-6 shadow-sm">
+                <summary class="cursor-pointer list-none flex items-center justify-between gap-4">
+                  <span class="font-display text-lg tracking-wide text-slate-900">What are your hours?</span>
+                  <span class="h-10 w-10 rounded-xl bg-brand-accent border border-slate-900/10 flex items-center justify-center text-slate-900 group-open:rotate-45 transition">
+                    <i class="bi bi-plus-lg"></i>
+                  </span>
+                </summary>
+                <div class="mt-4 text-sm text-slate-600 leading-relaxed space-y-2">
+                  <div class="flex items-center justify-between gap-4"><span>Monday–Friday</span><span class="font-semibold text-slate-900">9:00am–7:00pm</span></div>
+                  <div class="flex items-center justify-between gap-4"><span>Saturday</span><span class="font-semibold text-slate-900">8:00am–6:00pm</span></div>
+                  <div class="flex items-center justify-between gap-4"><span>Sunday</span><span class="font-semibold text-slate-900">10:00am–4:00pm</span></div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="bg-slate-950">
+      <div class="mx-auto max-w-6xl px-4 py-20 sm:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+          <div class="lg:col-span-7" data-aos="fade-up">
+            <div class="rounded-[2rem] border border-white/10 bg-white/5 backdrop-blur p-7 sm:p-8 shadow-premium h-full">
+              <h2 class="font-display text-3xl sm:text-4xl tracking-wide text-white">Contact Classic Cuts</h2>
+              <p class="mt-3 text-slate-200/90 leading-relaxed">
+                Call for availability, or email us with your preferred day/time. Walk-ins welcome.
+              </p>
+
+              <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="tel:+13454321866" class="h-14 rounded-2xl bg-brand-secondary text-white px-5 inline-flex items-center justify-between font-semibold hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary/70">
+                  <span class="inline-flex items-center gap-3"><i class="bi bi-telephone text-lg"></i>Call Now</span>
+                  <span class="text-white/90 text-sm">(345) 432-1866</span>
+                </a>
+                <a href="mailto:test-1767943736823-96cb7033@firstclicksites-test.com" class="h-14 rounded-2xl bg-white text-slate-900 px-5 inline-flex items-center justify-between font-semibold hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70">
+                  <span class="inline-flex items-center gap-3"><i class="bi bi-envelope text-lg"></i>Email</span>
+                  <span class="text-slate-600 text-sm">Quick reply</span>
+                </a>
+              </div>
+
+              <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="rounded-2xl border border-white/10 bg-slate-950/35 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="h-11 w-11 rounded-2xl bg-white/10 text-white flex items-center justify-center">
+                      <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs text-slate-200/75">Address</div>
+                      <div class="mt-1 text-sm font-semibold text-white">596 Washington Street</div>
+                      <div class="text-sm text-slate-200/85">Jersey City, NJ</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl border border-white/10 bg-slate-950/35 p-5">
+                  <div class="flex items-start gap-3">
+                    <div class="h-11 w-11 rounded-2xl bg-white/10 text-white flex items-center justify-center">
+                      <i class="bi bi-clock"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs text-slate-200/75">Hours</div>
+                      <div class="mt-1 text-sm text-slate-200/90">Mon–Fri: <span class="font-semibold text-white">9:00am–7:00pm</span></div>
+                      <div class="text-sm text-slate-200/90">Sat: <span class="font-semibold text-white">8:00am–6:00pm</span> • Sun: <span class="font-semibold text-white">10:00am–4:00pm</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-7 rounded-3xl bg-gradient-to-r from-brand-secondary/25 via-white/5 to-white/0 border border-brand-secondary/20 p-6">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                  <div>
+                    <div class="text-sm font-semibold text-white">Best for walk-ins</div>
+                    <div class="text-sm text-slate-200/85">Call first to check timing and reduce wait.</div>
+                  </div>
+                  <a href="tel:+13454321866" class="h-12 inline-flex items-center justify-center rounded-xl bg-slate-900 px-6 text-sm font-semibold text-white hover:bg-slate-800">
+                    <i class="bi bi-lightning-charge me-2"></i>Quick Call
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5" data-aos="fade-left">
+            <div class="rounded-[2rem] overflow-hidden border border-white/10 shadow-premium h-full bg-white">
+              <div class="relative h-64 sm:h-72 lg:h-full min-h-[420px]">
+                <iframe
+                  title="Map to 596 Washington Street, Jersey City, NJ"
+                  class="absolute inset-0 h-full w-full"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ&output=embed">
+                </iframe>
+                <div class="absolute inset-x-0 bottom-0 p-4">
+                  <div class="rounded-2xl bg-slate-950/70 backdrop-blur border border-white/10 p-4">
+                    <div class="flex items-center justify-between gap-3">
+                      <div class="text-white">
+                        <div class="text-xs text-slate-200/85">Visit us</div>
+                        <div class="text-sm font-semibold">596 Washington Street, Jersey City, NJ</div>
+                      </div>
+                      <a href="https://maps.google.com/?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ"
+                         target="_blank" rel="noreferrer"
+                         class="h-11 px-4 rounded-xl bg-white text-slate-900 text-sm font-semibold inline-flex items-center justify-center hover:bg-slate-50">
+                        <i class="bi bi-box-arrow-up-right me-2"></i>Open
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brand-accent border-t border-slate-900/10">
+    <div class="mx-auto max-w-6xl px-4 py-12">
+      <div class="grid gap-10 md:grid-cols-3">
+        <div>
+          <div class="font-display text-2xl tracking-wide text-slate-900">Classic Cuts Barbershop <span class="text-slate-400 text-sm align-middle">[TEST-02390D]</span></div>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Premium barbershop offering classic and modern cuts, hot towel shaves, and grooming services. Walk-ins welcome.
+          </p>
+        </div>
+
+        <div>
+          <div class="font-display text-lg tracking-wide text-slate-900">Quick Links</div>
+          <div class="mt-3 grid grid-cols-2 gap-2 text-sm">
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#services">Services</a>
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#about">Why Us</a>
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#reviews">Reviews</a>
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#gallery">Gallery</a>
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#faq">FAQ</a>
+            <a class="h-11 inline-flex items-center rounded-xl px-3 text-slate-700 hover:bg-white hover:text-slate-900" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-display text-lg tracking-wide text-slate-900">Contact</div>
+          <div class="mt-3 space-y-3 text-sm text-slate-700">
+            <a class="h-11 px-3 rounded-xl inline-flex items-center gap-2 hover:bg-white hover:text-slate-900" href="tel:+13454321866">
+              <i class="bi bi-telephone"></i><span>(345) 432-1866</span>
+            </a>
+            <a class="h-11 px-3 rounded-xl inline-flex items-center gap-2 hover:bg-white hover:text-slate-900" href="mailto:test-1767943736823-96cb7033@firstclicksites-test.com">
+              <i class="bi bi-envelope"></i><span class="truncate">test-1767943736823-96cb7033@firstclicksites-test.com</span>
+            </a>
+            <a class="h-11 px-3 rounded-xl inline-flex items-center gap-2 hover:bg-white hover:text-slate-900" target="_blank" rel="noreferrer"
+               href="https://maps.google.com/?q=596%20Washington%20Street%2C%20Jersey%20City%2C%20NJ">
+              <i class="bi bi-geo-alt"></i><span>596 Washington Street, Jersey City, NJ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-900/10 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-xs text-slate-500">
+        <div>© <span id="year"></span> Classic Cuts Barbershop [TEST-02390D]. All rights reserved.</div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-2">
+            <span class="h-2 w-2 rounded-full bg-brand-secondary"></span>
+            Built for mobile • Smooth scroll • WCAG-conscious contrast
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JS: Mobile menu + smooth anchor close + AOS init -->
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function setMenu(open) {
+      mobileMenu.classList.toggle('hidden', !open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      menuBtn.innerHTML = open ? '<i class="bi bi-x-lg text-lg"></i>' : '<i class="bi bi-list text-xl"></i>';
+    }
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+      setMenu(!isOpen);
+    });
+
+    // Close mobile menu on anchor click
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', () => {
+        if (window.matchMedia('(max-width: 1023px)').matches) setMenu(false);
+      });
+    });
+
+    // Close on outside click (mobile)
+    document.addEventListener('click', (e) => {
+      const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+      if (!isOpen) return;
+      const clickedInside = mobileMenu.contains(e.target) || menuBtn.contains(e.target);
+      if (!clickedInside) setMenu(false);
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
